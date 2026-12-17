@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/victory-ma-logo.png" alt="VIctory MA logo" width="240">
+
 # VIctory-MA
 
 **Native x86-64 Xbox Series X|S Compatibility Layer for Windows — Built for AMD & NVIDIA GPUs**
